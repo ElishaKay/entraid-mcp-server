@@ -41,6 +41,10 @@ This project provides a modular, resource-oriented FastMCP server for interactin
   - `.env` and secret files are excluded from version control.
   - Uses Microsoft best practices for authentication.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/hieutran-entraid-mcp-server).
+
 ## Project Structure
 
 ```
